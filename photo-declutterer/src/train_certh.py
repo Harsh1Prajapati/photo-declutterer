@@ -29,7 +29,7 @@ Our binary classification
 CLI usage
 ---------
     python -m src.train_certh \\
-        --certh  "C:/Users/DELL/Downloads/CERTH_ImageBlurDataset" \\
+        --certh  "data/CERTH_ImageBlurDataset" \\
         --outdir data/processed/certh_checkpoints \\
         --epochs-cnn 20 --epochs-resnet 12 \\
         --batch 32 --device auto

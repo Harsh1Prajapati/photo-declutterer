@@ -21,7 +21,7 @@ from src.train_certh import CERTHEvalDataset, _evaluate, EVAL_TRANSFORM
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
 log = logging.getLogger("eval")
 
-CERTH  = Path(r"C:\Users\DELL\Downloads\CERTH_ImageBlurDataset")
+CERTH  = Path("data/CERTH_ImageBlurDataset")
 OUTDIR = Path("data/processed/certh_checkpoints")
 REPORT = OUTDIR / "certh_evaluation_report.txt"
 

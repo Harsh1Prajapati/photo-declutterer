@@ -10,7 +10,7 @@ sys.path.insert(0, ".")
 from src.train_certh import main
 
 main([
-    "--certh",          r"C:\Users\DELL\Downloads\CERTH_ImageBlurDataset",
+    "--certh",          "data/CERTH_ImageBlurDataset",
     "--outdir",         "data/processed/certh_checkpoints",
     "--epochs-cnn",     "10",
     "--epochs-resnet",  "3",    # 3 more epochs from current best
